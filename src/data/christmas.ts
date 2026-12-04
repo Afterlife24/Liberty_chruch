@@ -55,7 +55,15 @@ export const christmasEvents: ChristmasEvent[] = [
   },
   {
     date: 'Friday 11th December',
-    groups: [{ lines: ['Youth Christmas Party 6.30-9.30pm at Liberty Gaer Hub'] }],
+    groups: [
+      {
+        lines: ['Youth Christmas Party 6.30-9.30pm at Liberty Gaer Hub'],
+        image: {
+          src: '/images/christmas/youth-christmas-ball-11-dec.jpg',
+          alt: 'Liberty Youth Christmas Ball, 11 December, 6:30 to 9:30pm. Dinner included. Dress code smart, ball, black tie.',
+        },
+      },
+    ],
   },
   {
     date: 'Sunday 13th December',
@@ -113,7 +121,7 @@ export const christmasEvents: ChristmasEvent[] = [
   },
   {
     date: 'Sunday 27th December',
-    groups: [{ lines: ['Liberty Gaer Sunday Services at 9am and 10.45am', 'Liberty Risca Sunday Service at 10.30am.'] }],
+    groups: [{ lines: ['Liberty Gaer Sunday Service at 10.30am', 'Liberty Risca Sunday Service at 10.30am.'] }],
   },
   {
     date: 'Friday 1st January',

@@ -19,21 +19,17 @@ const events: EventSlide[] = [
     popup: 'christmas',
   },
   {
-    image: '/images/uncomingevents/youth-november-2026.jpg',
-    alt: 'Liberty Youth November 2026 dates, Friday nights 7-9pm at Liberty Hub, Gaer Park Drive, Newport. Girls and Boys Night on 27 November',
-    link: '',
-  },
-  {
-    image: '/images/uncomingevents/marriage-matters-nov-2026.png',
-    alt: 'Marriage Matters, 27th and 28th November 2026. Two becoming one. Click to register your place',
-    link: 'https://libertychurchwales.churchsuite.com/events/6smj3p6x',
-  },
-  {
     image: '/images/uncomingevents/christmas-market-quiz-night-dec-2026.png',
     alt: 'Christmas Market 5-7pm and Quiz Night 7-9pm, Sunday 6th December, The Coffee House, Gaer Park Drive, Newport',
     link: '',
   },
   // The slides below open the Christmas at Liberty pop-up, which has the full details.
+  {
+    image: '/images/christmas/youth-christmas-ball-11-dec.jpg',
+    alt: 'Liberty Youth Christmas Ball, 11 December, 6:30 to 9:30pm. Dinner included. Dress code smart, ball, black tie. Click for all Christmas events.',
+    link: '',
+    popup: 'christmas',
+  },
   {
     image: '/images/christmas/carols-gaer-20-dec.jpg',
     alt: 'Carols at Liberty, 20th December, 9am and 10:45am, Liberty Hub, Gaer Park Drive, Newport. Click for all Christmas events.',

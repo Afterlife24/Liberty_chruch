@@ -10,7 +10,7 @@ export default function PlanningYourVisitPage() {
       {/* Hero */}
       <div className="relative w-full">
         <img
-          src="/images/I'm New Here/Liberty Website-I'm New Here-Plan Your Visit.jpg"
+          src="/images/I'm New Here/plan-your-visit.jpg"
           alt="Planning your visit to Liberty Church"
           className="w-full h-auto block"
         />

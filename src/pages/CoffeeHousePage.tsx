@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Instagram, Facebook } from 'lucide-react';
 import Seo from '../components/Seo';
+import MapsLink from '../components/MapsLink';
+import { GAER_MAP_QUERY } from '../data/locations';
 
 export default function CoffeeHousePage() {
   return (
@@ -32,6 +34,7 @@ export default function CoffeeHousePage() {
           <p className="text-gray-700 text-lg">Monday – Friday</p>
           <p className="text-gray-900 font-semibold text-lg">8:30am – 3pm</p>
           <p className="text-gray-600 mt-3">Liberty Church, Gaer Park Drive, Newport, NP20 3NN</p>
+          <MapsLink query={GAER_MAP_QUERY} />
         </div>
 
         <div>

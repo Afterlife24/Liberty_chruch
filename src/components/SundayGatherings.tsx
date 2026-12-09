@@ -2,6 +2,8 @@ import SectionTitle from './SectionTitle';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { useState, useRef, useEffect } from 'react';
 import { useSwipe } from './useSwipe';
+import MapsLink from './MapsLink';
+import { GAER_MAP_QUERY, RISCA_MAP_QUERY } from '../data/locations';
 
 interface CardProps {
   image: string;
@@ -20,6 +22,7 @@ const lightboxContent: Record<string, React.ReactNode> = {
       <div className="border-t border-gray-100 pt-4">
         <p className="font-semibold text-gray-900">Location:</p>
         <p>Gaer Park Drive, Newport, NP20 3NN</p>
+        <MapsLink query={GAER_MAP_QUERY} />
         <p className="mt-2 font-semibold text-gray-900">Time:</p>
         <p>Sundays at 9AM &amp; 10:45AM</p>
       </div>
@@ -31,6 +34,7 @@ const lightboxContent: Record<string, React.ReactNode> = {
       <div className="border-t border-gray-100 pt-4">
         <p className="font-semibold text-gray-900">Location:</p>
         <p>Risca Scouts Hall, Hafod Y Bryn, Risca, NP11 6LL</p>
+        <MapsLink query={RISCA_MAP_QUERY} />
         <p className="mt-2 font-semibold text-gray-900">Time:</p>
         <p>Sundays at 10:30AM</p>
       </div>

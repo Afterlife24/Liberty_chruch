@@ -1,3 +1,5 @@
+import MapsLink from './MapsLink';
+import { GAER_MAP_QUERY } from '../data/locations';
 import SectionTitle from './SectionTitle';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { useState, useRef, useEffect } from 'react';
@@ -83,6 +85,7 @@ const lightboxContent: Record<string, React.ReactNode> = {
       </div>
       <div className="border-t border-gray-100 pt-4">
         <p className="text-gray-600">Liberty Church, Gaer Park Drive, Newport, NP20 3NN</p>
+        <MapsLink query={GAER_MAP_QUERY} />
       </div>
       <div className="border-t border-gray-100 pt-4">
         <h4 className="font-condensed font-black text-lg uppercase text-gray-900 mb-2">Follow Us</h4>

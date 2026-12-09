@@ -29,16 +29,16 @@ export default function CoffeeHousePage() {
 
         <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-gray-900">
           <h2 className="font-condensed font-bold text-xl uppercase text-gray-900 mb-2">Opening Times</h2>
-          <p className="text-gray-700 text-lg">Tuesday – Friday</p>
-          <p className="text-gray-900 font-semibold text-lg">8:30am – 3:00pm</p>
+          <p className="text-gray-700 text-lg">Monday – Friday</p>
+          <p className="text-gray-900 font-semibold text-lg">8:30am – 3pm</p>
           <p className="text-gray-600 mt-3">Liberty Church, Gaer Park Drive, Newport, NP20 3NN</p>
         </div>
 
         <div>
           <h2 className="font-condensed font-black text-2xl uppercase text-gray-900 mb-3">Follow Us</h2>
           <div className="flex gap-4">
-            <a href="https://www.instagram.com/thecoffeehouseuk" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-900 hover:text-gray-600 transition-colors">
-              <Instagram className="w-5 h-5" /> thecoffeehouseuk
+            <a href="https://www.instagram.com/thecoffeehouse.uk" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-900 hover:text-gray-600 transition-colors">
+              <Instagram className="w-5 h-5" /> thecoffeehouse.uk
             </a>
             <a href="https://www.facebook.com/thecoffeehouse.uk" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-900 hover:text-gray-600 transition-colors">
               <Facebook className="w-5 h-5" /> thecoffeehouse.uk

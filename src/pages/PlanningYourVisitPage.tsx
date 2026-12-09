@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import Seo from '../components/Seo';
+import { GAER_MAP_QUERY, RISCA_MAP_QUERY, googleMapsUrl } from '../data/locations';
 
 export default function PlanningYourVisitPage() {
   return (
@@ -34,16 +35,28 @@ export default function PlanningYourVisitPage() {
         </p>
 
         <div className="grid sm:grid-cols-2 gap-6">
-          <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-gray-900">
+          <a
+            href={googleMapsUrl(GAER_MAP_QUERY)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block bg-gray-50 hover:bg-gray-100 p-6 rounded-lg border-l-4 border-gray-900 transition-colors"
+          >
             <h2 className="font-condensed font-bold text-xl uppercase text-gray-900 mb-2">Liberty Gaer Hub</h2>
             <p className="text-gray-700">Gaer Park Drive, Newport, NP20 3NN</p>
             <p className="text-gray-700 font-semibold mt-1">Sundays at 9am &amp; 10:45am</p>
-          </div>
-          <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-gray-900">
+            <p className="text-gray-900 text-sm font-semibold underline mt-3">Open in Google Maps<span className="sr-only"> (opens in a new tab)</span></p>
+          </a>
+          <a
+            href={googleMapsUrl(RISCA_MAP_QUERY)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block bg-gray-50 hover:bg-gray-100 p-6 rounded-lg border-l-4 border-gray-900 transition-colors"
+          >
             <h2 className="font-condensed font-bold text-xl uppercase text-gray-900 mb-2">Liberty Risca</h2>
             <p className="text-gray-700">Risca Scouts Hall, Hafod Y Bryn, Risca, NP11 6LL</p>
             <p className="text-gray-700 font-semibold mt-1">Sundays at 10:30am</p>
-          </div>
+            <p className="text-gray-900 text-sm font-semibold underline mt-3">Open in Google Maps<span className="sr-only"> (opens in a new tab)</span></p>
+          </a>
         </div>
 
         <div>

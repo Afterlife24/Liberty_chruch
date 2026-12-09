@@ -78,8 +78,8 @@ const lightboxContent: Record<string, React.ReactNode> = {
     <div className="space-y-4 text-gray-700 text-base leading-relaxed">
       <div>
         <h4 className="font-condensed font-black text-lg uppercase text-gray-900 mb-2">Opening Times</h4>
-        <p>Tuesday – Friday</p>
-        <p className="font-semibold text-gray-900">8:30am – 3:00pm</p>
+        <p>Monday – Friday</p>
+        <p className="font-semibold text-gray-900">8:30am – 3pm</p>
       </div>
       <div className="border-t border-gray-100 pt-4">
         <p className="text-gray-600">Liberty Church, Gaer Park Drive, Newport, NP20 3NN</p>
@@ -87,7 +87,7 @@ const lightboxContent: Record<string, React.ReactNode> = {
       <div className="border-t border-gray-100 pt-4">
         <h4 className="font-condensed font-black text-lg uppercase text-gray-900 mb-2">Follow Us</h4>
         <div className="flex flex-col gap-1">
-          <a href="https://www.instagram.com/thecoffeehouseuk" target="_blank" rel="noopener noreferrer" className="text-gray-900 underline hover:text-gray-600 transition-colors">Instagram: thecoffeehouseuk</a>
+          <a href="https://www.instagram.com/thecoffeehouse.uk" target="_blank" rel="noopener noreferrer" className="text-gray-900 underline hover:text-gray-600 transition-colors">Instagram: thecoffeehouse.uk</a>
           <a href="https://www.facebook.com/thecoffeehouse.uk" target="_blank" rel="noopener noreferrer" className="text-gray-900 underline hover:text-gray-600 transition-colors">Facebook: thecoffeehouse.uk</a>
         </div>
       </div>

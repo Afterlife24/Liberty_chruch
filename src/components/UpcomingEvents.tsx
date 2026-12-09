@@ -18,11 +18,6 @@ const events: EventSlide[] = [
     link: '',
     popup: 'christmas',
   },
-  {
-    image: '/images/uncomingevents/christmas-market-quiz-night-dec-2026.png',
-    alt: 'Christmas Market 5-7pm and Quiz Night 7-9pm, Sunday 6th December, The Coffee House, Gaer Park Drive, Newport',
-    link: '',
-  },
   // The slides below open the Christmas at Liberty pop-up, which has the full details.
   {
     image: '/images/christmas/youth-christmas-ball-11-dec.jpg',

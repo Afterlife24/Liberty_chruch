@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import SectionTitle from './SectionTitle';
 import { MapPin, Clock } from 'lucide-react';
+import { GAER_MAP_QUERY, RISCA_MAP_QUERY } from '../data/locations';
 
 interface Location {
   id: string;
@@ -8,8 +9,7 @@ interface Location {
   address: string;
   times: string;
   /**
-   * What Google Maps searches for. An address works, but an exact pin is better:
-   * paste coordinates here, e.g. '51.6066,-3.0921' (right-click the spot in Google Maps to copy them).
+   * What Google Maps searches for: an address, or exact coordinates (see src/data/locations.ts).
    */
   mapQuery: string;
   mapTitle: string;
@@ -21,7 +21,7 @@ const locations: Location[] = [
     name: 'Liberty Gaer Hub',
     address: 'Gaer Park Drive, Newport, NP20 3NN',
     times: 'Sundays at 9am & 10:45am',
-    mapQuery: 'Gaer Park Drive, Newport, NP20 3NN',
+    mapQuery: GAER_MAP_QUERY,
     mapTitle: 'Map of Liberty Gaer Hub, Gaer Park Drive, Newport',
   },
   {
@@ -29,16 +29,16 @@ const locations: Location[] = [
     name: 'Liberty Risca',
     address: 'Risca Scouts Hall, Hafod Y Bryn, Risca, NP11 6LL',
     times: 'Sundays at 10:30am',
-    mapQuery: 'Risca Scouts Hall, Hafod Y Bryn, Risca, NP11 6LL',
+    mapQuery: RISCA_MAP_QUERY,
     mapTitle: 'Map of Liberty Risca, Risca Scouts Hall, Hafod Y Bryn, Risca',
   },
   {
     id: 'coffee',
     name: 'The Coffee House',
     address: 'Gaer Park Drive, Newport, NP20 3NN',
-    times: 'Tuesday – Friday, 8:30am – 3:00pm',
+    times: 'Monday – Friday, 8:30am – 3pm',
     // Same building as the Gaer Hub.
-    mapQuery: 'Gaer Park Drive, Newport, NP20 3NN',
+    mapQuery: GAER_MAP_QUERY,
     mapTitle: 'Map of The Coffee House, Gaer Park Drive, Newport',
   },
 ];
